@@ -1,0 +1,343 @@
+* {
+    padding: 0;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.container {}
+
+.navbar {
+    display: flex;
+    padding: 20px 75px;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.right {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 0;
+
+
+}
+
+.right ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.right button {
+    background-color: lightgreen;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    padding: 10px;
+    color: white;
+}
+
+.left {
+    margin: 0;
+
+}
+
+.banner {
+    display: flex;
+    PADDING: 20PX;
+
+}
+
+.text-side {
+    width: 60%;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.img-side {
+    width: 30%;
+
+}
+
+.text-side h1 {
+    font-size: 69px;
+}
+
+span {
+    color: lightgreen;
+}
+
+.text-side p {
+    font-size: 20px;
+    margin: 0;
+
+}
+
+.text-side button {
+    padding: 10px;
+    background-color: lightgreen;
+    border: none;
+    border-radius: 5px;
+    margin: 0;
+    color: white;
+    width: 15%;
+
+}
+
+.dot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.clients {
+    PADDING: 20PX 50PX;
+
+}
+
+.text {
+    text-align: center;
+}
+
+.logo {
+    display: flex;
+    justify-content: space-around;
+    padding: 30PX;
+}
+
+.logo img {
+    margin: 0;
+
+}
+
+.mannage {
+    PADDING: 20PX 50PX;
+
+}
+
+.headings {
+    text-align: center;
+}
+
+.headings h1 {
+    width: 33%;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 50px;
+    gap: 25px;
+}
+
+.card1,
+.card2,
+.card3 {
+    width: 27%;
+    background: #F5F7F9;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s ease;
+    min-width: 250px;
+}
+
+.cards div:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cards img {
+    width: 70px;
+    margin-bottom: 15px;
+}
+
+.cards h4 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.cards p {
+    font-size: 15px;
+    line-height: 22px;
+    color: #666;
+}
+
+
+@media (max-width: 360px) {
+    .cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cards div {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cards div {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 575px) {
+    .cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cards div {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 767px) {
+    .cards div {
+        width: 45%;
+    }
+}
+
+@media (max-width: 991px) {
+    .cards div {
+        width: 45%;
+    }
+}
+
+@media (max-width: 1199px) {
+    .cards div {
+        width: 30%;
+    }
+}
+
+
+@media (max-width: 360px) {
+
+    .navbar {
+        padding: 10px 20px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .right ul {
+        display: none;
+    }
+
+    .banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .text-side h1 {
+        font-size: 32px;
+    }
+
+    .img-side img {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 10px 20px;
+        flex-direction: row;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .right ul {
+        display: none;
+    }
+
+    .banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .text-side h1 {
+        font-size: 36px;
+    }
+
+    .img-side img {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 575px) {
+
+    .logo {
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .headings h1 {
+        font-size: 20px;
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 767px) {
+
+    .banner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .text-side {
+        width: 100%;
+    }
+
+    .text-side button {
+        width: 100%;
+    }
+
+    .img-side {
+        width: 80%;
+    }
+}
+
+
+@media (max-width: 991px) {
+
+    .text-side h1 {
+        font-size: 50px;
+    }
+}
+
+
+@media (min-width: 1920px) {
+    .container {
+        max-width: 1600px;
+        margin: 0 auto;
+    }
+}
+
+@media (min-width: 2560px) {
+    .container {
+        max-width: 2000px;
+        margin: 0 auto;
+    }
+}
+
+@media (min-width: 3840px) {
+    .container {
+        max-width: 2400px;
+        margin: 0 auto;
+    }
+}
